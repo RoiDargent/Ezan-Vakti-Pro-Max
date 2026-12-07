@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingHorizontal="10dp"
+    android:paddingVertical="4dp">
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <TextView android:id="@+id/lbl_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="İmsak" android:textSize="12sp" android:textStyle="bold" android:maxLines="1"/>
+        <TextView android:id="@+id/time_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textSize="14sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <TextView android:id="@+id/lbl_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sabah" android:textSize="12sp" android:textStyle="bold" android:maxLines="1"/>
+        <TextView android:id="@+id/time_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textSize="14sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <TextView android:id="@+id/lbl_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Güneş" android:textSize="12sp" android:textStyle="bold" android:maxLines="1"/>
+        <TextView android:id="@+id/time_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textSize="14sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <TextView android:id="@+id/lbl_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Öğle" android:textSize="12sp" android:textStyle="bold" android:maxLines="1"/>
+        <TextView android:id="@+id/time_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textSize="14sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <TextView android:id="@+id/lbl_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="İkindi" android:textSize="12sp" android:textStyle="bold" android:maxLines="1"/>
+        <TextView android:id="@+id/time_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textSize="14sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <TextView android:id="@+id/lbl_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Akşam" android:textSize="12sp" android:textStyle="bold" android:maxLines="1"/>
+        <TextView android:id="@+id/time_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textSize="14sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <TextView android:id="@+id/lbl_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Yatsı" android:textSize="12sp" android:textStyle="bold" android:maxLines="1"/>
+        <TextView android:id="@+id/time_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textSize="14sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+</LinearLayout>
